@@ -52,6 +52,7 @@ http://patshaughnessy.net/
 http://psy-lob-saw.blogspot.com/  
 
 ## JavaScript
+https://parish.cv  
 https://medium.com/@kentcdodds  
 http://mrale.ph/  
 https://addyosmani.com/blog/  
